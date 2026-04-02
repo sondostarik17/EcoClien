@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 flex items-center justify-center min-h-screen p-5">
+
+<form id="loginForm" class="w-full max-w-md p-5 rounded-2xl bg-gray-900 border border-gray-800 flex flex-col gap-4 text-white">
+  <!-- Title -->
+  <p class="text-2xl font-semibold text-green-400 relative pl-8 flex items-center">
+    Login
+    <span class="absolute left-0 w-4 h-4 rounded-full bg-green-400"></span>
+    <span class="absolute left-0 w-4 h-4 rounded-full bg-green-400 animate-ping"></span>
+  </p>
+
+  <!-- Message -->
+  <p class="text-sm text-white/70">Enter your credentials to access your account.</p>
+
+  <!-- Username -->
+  <label class="relative">
+    <input type="text" id="namellogin" required class="bg-gray-800 text-white w-full px-2 pt-5 pb-1 rounded-lg border border-gray-600 outline-none peer" placeholder=" ">
+    <span class="absolute left-2 top-3 text-white/50 text-sm transition-all duration-300 peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-0 peer-focus:text-xs peer-focus:text-green-400 peer-valid:top-0 peer-valid:text-xs peer-valid:text-green-400 font-semibold">Username</span>
+  </label>
+
+  <!-- Password -->
+  <label class="relative">
+    <input type="password" id="passwordlogin" required class="bg-gray-800 text-white w-full px-2 pt-5 pb-1 rounded-lg border border-gray-600 outline-none peer" placeholder=" ">
+    <span class="absolute left-2 top-3 text-white/50 text-sm transition-all duration-300 peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-0 peer-focus:text-xs peer-focus:text-green-400 peer-valid:top-0 peer-valid:text-xs peer-valid:text-green-400 font-semibold">Password</span>
+  </label>
+
+  <!-- Remember Me -->
+  <label class="flex items-center gap-2 text-white/70">
+    <input type="checkbox" class="accent-green-400">
+    Remember me
+  </label>
+
+  <!-- Submit Button -->
+  <button type="submit" id="loginBtn" class="bg-green-400 hover:bg-green-400/60 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-300 mt-2">Login</button>
+
+  <!-- Register Link -->
+  <p class="text-sm text-white/70 text-center mt-2">Don't have an account? <a href="registar.html" class="text-green-400 hover:underline">Register</a></p>
+</form>
+
+<script>
+  const loginForm = document.getElementById('loginForm');
+  const _name = document.getElementById('namellogin');
+  const passwordlogin = document.getElementById('passwordlogin');
+
+  loginForm.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const getUsername = localStorage.getItem("Firstname");
+    const getPassword = localStorage.getItem("Password");
+
+    if(_name.value === "" || passwordlogin.value === ""){
+      alert("Please fill in all fields.");
+      return;
+    }
+
+    if(getUsername && getUsername.trim() === _name.value && getPassword && getPassword.trim() === passwordlogin.value){
+      setTimeout(() => {
+        window.location = "index.html";
+      }, 1000);
+    } else {
+      alert("Invalid username or password.");
+    }
+  });
+</script>
+
+</body>
+</html>

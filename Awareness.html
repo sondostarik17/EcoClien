@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Awareness</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="css/all.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans">
+
+ <nav class="bg-white shadow-md w-full">
+    <div class="max-w-7xl mx-auto px-5 py-3 flex flex-col sm:flex-row justify-between items-center gap-3 sm:gap-0">
+
+      <!-- Left side -->
+      <div class="flex items-center gap-3 w-full sm:w-auto justify-between">
+        <img src="./imgs/photo_2026-03-22_06-43-35.jpg" class="rounded-full w-10 h-10" alt="Logo">
+        <button class="sm:hidden text-gray-700" id="menuBtn">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+
+      <!-- Menu -->
+      <ul id="menuList" class="flex flex-col sm:flex-row gap-2 sm:gap-5 w-full sm:w-auto hidden sm:flex items-center">
+        <li><a href="index.html" class="hover:text-green-600 font-medium">Home</a></li>
+        <li><a href="Report.html" class="text-green-700 font-bold">Report</a></li>
+        <li><a href="map.html" class="hover:text-green-600 font-medium">Map</a></li>
+        <li><a href="contact.html" class="hover:text-green-600 font-medium">Contact</a></li>
+        <li><a href="Awareness.html" class="hover:text-green-600 font-medium">Awareness</a></li>
+        <li><a href="trakrequsts.html" class="hover:text-green-600 font-medium">Track Requests</a></li>
+
+        <li>
+          <a href="login.html" class="bg-green-600 text-white px-3 py-1 rounded-xl hover:bg-green-700 flex items-center gap-1">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const menuList = document.getElementById("menuList");
+    menuBtn.addEventListener("click", () => { menuList.classList.toggle("hidden"); });
+  </script>
+
+  <!-- Section 1 -->
+  <div class="sec1 grid grid-cols-1 md:grid-cols-2 gap-6 p-6 items-center bg-cover bg-center rounded-xl shadow-lg">
+    <img src="./imgs/download (13).jfif" alt="Environmental Awareness" class="rounded-xl shadow-lg w-full">
+    <div>
+      <h1 class="text-3xl sm:text-4xl font-bold text-green-700 mb-3">Environmental Awareness Together</h1>
+      <h3 class="text-xl sm:text-2xl font-bold text-green-700 mb-2">Together Towards a Cleaner Environment 🌱</h3>
+      <p class="text-gray-600">Learn about the importance of preserving culture and how simple actions can make a big difference in protecting our environment.</p>
+    </div>
+  </div>
+
+  <!-- What happens if we don't clean -->
+  <div class="container mx-auto mt-10">
+    <div class="p-6 mt-6 bg-green-100 rounded-xl shadow-lg w-full">
+      <h2 class="text-2xl font-bold mb-2 text-center">What happens if we don't clean the environment?</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
+        <div class="bg-red-200 p-2 rounded-xl shadow-md text-center">
+          <img src="./imgs/coronavirus.png" class="w-1/2 mx-auto mb-2">
+          <h3 class="text-2xl text-red-700">Spread of Diseases</h3>
+          <p>Waste and dirt are a breeding ground for germs and bacteria.</p>
+        </div>
+        <div class="bg-purple-200 p-2 rounded-xl shadow-md text-center">
+          <img src="./imgs/odor.png" class="w-1/2 mx-auto mb-2">
+          <h3 class="text-2xl text-purple-700">Bad Odor</h3>
+          <p>Accumulated garbage causes unpleasant smells and unhealthy air.</p>
+        </div>
+        <div class="bg-yellow-200 p-2 rounded-xl shadow-md text-center">
+          <img src="./imgs/factory.png" class="w-1/2 mx-auto mb-2">
+          <h3 class="text-2xl text-yellow-700">Air & Water Pollution</h3>
+          <p>Trash pollutes the air, water, and harms living creatures.</p>
+        </div>
+        <div class="bg-blue-200 p-2 rounded-xl shadow-md text-center">
+          <img src="./imgs/water-pollution.png" class="w-1/2 mx-auto mb-2">
+          <h3 class="text-2xl text-blue-700">Blocked Drains</h3>
+          <p>Waste clogs drains and causes water overflow and flooding.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Daily Eco Tips -->
+  <div class="p-6 mt-6 bg-green-100 rounded-xl shadow-lg w-full">
+    <h2 class="text-2xl font-bold text-center text-green-500 mb-2">DAILY ECO TIPS To Keep the Environment Clean</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
+      <div class="bg-green-200 p-2 rounded-xl shadow-md flex flex-col sm:flex-row items-center justify-center gap-2 text-center sm:text-left">
+        <img src="./imgs/trash-bin.png" class="w-1/3 sm:w-1/2 mx-auto sm:mx-0">
+        <div>
+          <h3 class="text-2xl text-green-700">Use Trash Bins</h3>
+          <p>Dispose of waste in the designated bins.</p>
+        </div>
+      </div>
+      <div class="bg-blue-200 p-2 rounded-xl shadow-md flex flex-col sm:flex-row items-center justify-center gap-2 text-center sm:text-left">
+        <img src="./imgs/plastic-bottle.png" class="w-1/3 sm:w-1/2 mx-auto sm:mx-0">
+        <div>
+          <h3 class="text-2xl text-blue-700">Reduce Plastic Use</h3>
+          <p>Use reusable bottles and bags to reduce plastic waste.</p>
+        </div>
+      </div>
+      <div class="bg-purple-200 p-2 rounded-xl shadow-md flex flex-col sm:flex-row items-center justify-center gap-2 text-center sm:text-left">
+        <img src="./imgs/recycle-bin.png" class="w-1/3 sm:w-1/2 mx-auto sm:mx-0">
+        <div>
+          <h3 class="text-2xl text-purple-700">Separate Waste Types</h3>
+          <p>Separate organic and recyclable waste for effective recycling.</p>
+        </div>
+      </div>
+      <div class="bg-yellow-200 p-2 rounded-xl shadow-md flex flex-col sm:flex-row items-center justify-center gap-2 text-center sm:text-left">
+        <img src="./imgs/cleaning.png" class="w-1/3 sm:w-1/2 mx-auto sm:mx-0">
+        <div>
+          <h3 class="text-2xl text-yellow-700">Keep Your Space Clean</h3>
+          <p>Always keep your home, street, and surroundings clean and tidy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Types of Waste & Did You Know -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6 container mx-auto">
+    <div class="p-6 bg-green-100 rounded-xl shadow-lg">
+      <h2 class="text-2xl font-bold mb-4 text-center">TYPES OF WASTE & HOW TO HANDLE THEM</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-blue-200 p-2 rounded-xl shadow-md text-center">
+          <h3 class="text-2xl text-blue-700 mb-2">PLASTIC</h3>
+          <img src="./imgs/plastic.png" class="w-1/2 mx-auto mb-2">
+          <p>Can be recycled. Put in the Blue Bin.</p>
+        </div>
+        <div class="bg-green-200 p-2 rounded-xl shadow-md text-center">
+          <h3 class="text-2xl text-green-700 mb-2">Paper</h3>
+          <img src="./imgs/paper-stack.png" class="w-1/2 mx-auto mb-2">
+          <p>Can be recycled. Put in the Green Bin.</p>
+        </div>
+        <div class="bg-yellow-200 p-2 rounded-xl shadow-md text-center">
+          <h3 class="text-2xl text-yellow-700 mb-2">GLASS</h3>
+          <img src="./imgs/glass-bottle.png" class="w-1/2 mx-auto mb-2">
+          <p>Can be recycled. Put in the Yellow Bin.</p>
+        </div>
+        <div class="bg-amber-800 p-2 rounded-xl shadow-md text-center">
+          <h3 class="text-2xl text-amber-700 mb-2">ORGANIC</h3>
+          <img src="./imgs/banana.png" class="w-1/2 mx-auto mb-2">
+          <p>Used for compost. Put in the Brown Bin.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-6 bg-green-100 rounded-xl shadow-lg">
+      <h2 class="text-2xl font-bold text-center mb-4">DID YOU KNOW? <img src="./imgs/lightbulb.png" class="w-8 h-8 inline-block"></h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="bg-green-200 p-2 rounded-xl shadow-md flex items-center gap-2">
+          <img src="./imgs/recycle-symbol.png" class="w-1/3 sm:w-1/4 mx-auto sm:mx-0">
+          <div>
+            <h3 class="text-2xl text-green-700">450 Years</h3>
+            <p>Plastic bottles take about 450 years to decompose.</p>
+          </div>
+        </div>
+        <div class="bg-stone-200 p-2 rounded-xl shadow-md flex items-center gap-2">
+          <img src="./imgs/flash.png" class="w-1/3 sm:w-1/4 mx-auto sm:mx-0">
+          <div>
+            <h3 class="text-2xl text-stone-900">Energy Saving</h3>
+            <p>Recycling saves a lot of energy and natural resources.</p>
+          </div>
+        </div>
+        <div class="bg-blue-200 p-2 rounded-xl shadow-md flex items-center gap-2">
+          <img src="./imgs/heart (1).png" class="w-1/3 sm:w-1/4 mx-auto sm:mx-0">
+          <div>
+            <h3 class="text-2xl text-black-700">Clean City = Healthy Life</h3>
+            <p>A clean environment reduces diseases and improves quality of life.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz -->
+  <div class="p-6 bg-gray-100 rounded-xl shadow-lg mt-6 container mx-auto">
+    <h3 class="text-center text-green-700 font-bold text-xl mb-4"><img src="./imgs/brain.png" class="w-8 h-8 inline-block"> Your Knowledge</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-white p-4 rounded-xl shadow text-center">
+        <p>Is glass recyclable?</p>
+        <div class="mt-2">
+          <button onclick="check(1,true)" class="bg-green-500 text-white px-3 py-1 m-1 rounded">Yes</button>
+          <button onclick="check(1,false)" class="bg-red-500 text-white px-3 py-1 m-1 rounded">No</button>
+        </div>
+        <p id="q1"></p>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow text-center">
+        <p>How many years does it take for plastic to decompose?</p>
+        <div class="mt-2">
+          <button onclick="check(2,false)" class="bg-gray-300 px-3 py-1 m-1 rounded">50</button>
+          <button onclick="check(2,true)" class="bg-green-500 text-white px-3 py-1 m-1 rounded">450</button>
+        </div>
+        <p id="q2"></p>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow text-center">
+        <p>What is the best solution for pollution?</p>
+        <div class="mt-2">
+          <button onclick="check(3,true)" class="bg-green-500 text-white px-3 py-1 m-1 rounded">Recycling</button>
+          <button onclick="check(3,false)" class="bg-red-500 text-white px-3 py-1 m-1 rounded">Ignoring</button>
+        </div>
+        <p id="q3"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function check(q, correct) {
+      let el = document.getElementById("q" + q);
+      if (correct) {
+        el.innerHTML = "✔ Yes";
+        el.className = "text-green-600 font-bold";
+      } else {
+        el.innerHTML = "❌ No";
+        el.className = "text-red-600 font-bold";
+      }
+    }
+  </script>
+
+  <!-- Share Awareness & Start Yourself -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6 container mx-auto">
+    <div class="p-6 bg-gray-100 rounded-xl shadow-lg text-center">
+      <h2 class="text-2xl font-bold text-green-700 mb-2">SHARE AWARENESS</h2>
+      <p class="text-gray-600 mb-4">Share this information with your friends.</p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div class="flex gap-1 bg-gray-400 px-3 py-2 rounded-xl"><img src="./imgs/communication.png" class="w-4 h-4 mt-1"><a href=""> Facebook</a></div>
+        <div class="flex gap-1 bg-gray-400 px-3 py-2 rounded-xl"><img src="./imgs/instagram.png" class="w-4 h-4 mt-1"><a href=""> Instagram</a></div>
+        <div class="flex gap-1 bg-gray-400 px-3 py-2 rounded-xl"><img src="./imgs/logo.png" class="w-4 h-4 mt-1"><a href=""> WhatsApp</a></div>
+      </div>
+    </div>
+
+    <div class="p-6 bg-green-800 rounded-xl shadow-lg text-center text-white">
+      <h2 class="text-2xl font-bold mb-2">START WITH YOURSELF... AND MAKE YOUR CITY CLEAN!</h2>
+      <p class="mt-5">Small actions create a big change for a better environment.</p>
+      <button class="bg-green-600 text-white px-4 py-2 mt-4 rounded-2xl font-semibold hover:bg-green-700 transition-all duration-300 shadow-lg hover:shadow-2xl focus:ring-4 focus:ring-green-300">
+        <a href="">Report Now</a>
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-green-800 text-white p-6 mt-10 text-center">
+    <p>&copy; 2026 Smart Garbage System | Awareness Page Together towards a clean and better future.</p>
+  </footer>
+
+</body>
+</html>

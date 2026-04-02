@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 flex items-center justify-center min-h-screen p-5">
+
+<form id="registerForm" class="w-full max-w-md p-5 rounded-2xl bg-gray-900 border border-gray-800 flex flex-col gap-4 text-white">
+  <!-- Title -->
+  <p class="text-2xl font-semibold text-green-400 relative pl-8 flex items-center">
+    Register
+    <span class="absolute left-0 w-4 h-4 rounded-full bg-green-400"></span>
+    <span class="absolute left-0 w-4 h-4 rounded-full bg-green-400 animate-ping"></span>
+  </p>
+
+  <!-- Message -->
+  <p class="text-sm text-white/70">Signup now and get full access to our app.</p>
+
+  <!-- Firstname & Lastname -->
+  <div class="flex flex-col sm:flex-row gap-2 w-full">
+    <label class="relative flex-1">
+      <input type="text" id="Firstname" required class="bg-gray-800 text-white w-full px-2 pt-5 pb-1 rounded-lg border border-gray-600 outline-none peer" placeholder=" ">
+      <span class="absolute left-2 top-3 text-white/50 text-sm transition-all duration-300 peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-0 peer-focus:text-xs peer-focus:text-green-400 peer-valid:top-0 peer-valid:text-xs peer-valid:text-green-400 font-semibold">Firstname</span>
+    </label>
+
+    <label class="relative flex-1">
+      <input type="text" id="Lastname" required class="bg-gray-800 text-white w-full px-2 pt-5 pb-1 rounded-lg border border-gray-600 outline-none peer" placeholder=" ">
+      <span class="absolute left-2 top-3 text-white/50 text-sm transition-all duration-300 peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-0 peer-focus:text-xs peer-focus:text-green-400 peer-valid:top-0 peer-valid:text-xs peer-valid:text-green-400 font-semibold">Lastname</span>
+    </label>
+  </div>
+
+  <!-- Email -->
+  <label class="relative">
+    <input type="email" id="email" required class="bg-gray-800 text-white w-full px-2 pt-5 pb-1 rounded-lg border border-gray-600 outline-none peer" placeholder=" ">
+    <span class="absolute left-2 top-3 text-white/50 text-sm transition-all duration-300 peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-0 peer-focus:text-xs peer-focus:text-green-400 peer-valid:top-0 peer-valid:text-xs peer-valid:text-green-400 font-semibold">Email</span>
+  </label>
+
+  <!-- Password -->
+  <label class="relative">
+    <input type="password" id="Password" required class="bg-gray-800 text-white w-full px-2 pt-5 pb-1 rounded-lg border border-gray-600 outline-none peer" placeholder=" ">
+    <span class="absolute left-2 top-3 text-white/50 text-sm transition-all duration-300 peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-0 peer-focus:text-xs peer-focus:text-green-400 peer-valid:top-0 peer-valid:text-xs peer-valid:text-green-400 font-semibold">Password</span>
+  </label>
+
+  <!-- Confirm Password -->
+  <label class="relative">
+    <input type="password" id="ConfirmPassword" required class="bg-gray-800 text-white w-full px-2 pt-5 pb-1 rounded-lg border border-gray-600 outline-none peer" placeholder=" ">
+    <span class="absolute left-2 top-3 text-white/50 text-sm transition-all duration-300 peer-placeholder-shown:top-3 peer-placeholder-shown:text-sm peer-focus:top-0 peer-focus:text-xs peer-focus:text-green-400 peer-valid:top-0 peer-valid:text-xs peer-valid:text-green-400 font-semibold">Confirm Password</span>
+  </label>
+
+  <!-- Submit Button -->
+  <button type="submit" class="bg-green-400 hover:bg-green-400/60 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-300 mt-2">Submit</button>
+
+  <!-- Signin -->
+  <p class="text-sm text-white/70 text-center mt-2">Already have an account? <a href="login.html" class="text-green-400 hover:underline">Signin</a></p>
+</form>
+
+<script>
+  const form = document.getElementById('registerForm');
+  const _name = document.getElementById('Firstname');
+  const lastname = document.getElementById('Lastname');
+  const email = document.getElementById('email');
+  const password = document.getElementById('Password');
+  const confirmPassword = document.getElementById('ConfirmPassword');
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    if(_name.value === "" || lastname.value === "" || email.value === "" || password.value === "" || confirmPassword.value === ""){
+      alert("Please fill in all fields.");
+      return;
+    }
+
+    if(password.value !== confirmPassword.value){
+      alert("Passwords do not match.");
+      return;
+    }
+
+    localStorage.setItem("Firstname", _name.value);
+    localStorage.setItem("Lastname", lastname.value);
+    localStorage.setItem("Email", email.value);
+    localStorage.setItem("Password", password.value);
+
+    setTimeout(() => {
+      window.location = "login.html";
+    }, 1000);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Report Issue</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="bg-white shadow-md w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-5 py-3 flex items-center justify-between">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+        <img src="./imgs/photo_2026-03-22_06-43-35.jpg" class="rounded-full w-10 h-10 sm:w-12 sm:h-12 object-cover" alt="Logo">
+        <h2 class="text-lg sm:text-xl font-bold text-green-700">Clean City</h2>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="sm:hidden text-gray-700" id="menuBtn">
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </button>
+
+      <!-- Desktop Menu -->
+      <ul id="menuList" class="hidden sm:flex flex-row gap-3 md:gap-5 items-center text-sm md:text-base">
+        <li><a href="index.html" class="hover:text-green-600 font-medium">Home</a></li>
+        <li><a href="Report.html" class="text-green-700 font-bold">Report</a></li>
+        <li><a href="map.html" class="hover:text-green-600 font-medium">Map</a></li>
+        <li><a href="contact.html" class="hover:text-green-600 font-medium">Contact</a></li>
+        <li><a href="Awareness.html" class="hover:text-green-600 font-medium">Awareness</a></li>
+        <li><a href="trakrequsts.html" class="hover:text-green-600 font-medium">Track Requests</a></li>
+        <li>
+          <a href="login.html" class="bg-green-600 text-white px-3 py-2 rounded-xl hover:bg-green-700 flex items-center gap-1">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="sm:hidden hidden px-4 pb-4">
+      <ul class="flex flex-col gap-3 text-sm">
+        <li><a href="index.html" class="block hover:text-green-600 font-medium">Home</a></li>
+        <li><a href="Report.html" class="block text-green-700 font-bold">Report</a></li>
+        <li><a href="map.html" class="block hover:text-green-600 font-medium">Map</a></li>
+        <li><a href="contact.html" class="block hover:text-green-600 font-medium">Contact</a></li>
+        <li><a href="Awareness.html" class="block hover:text-green-600 font-medium">Awareness</a></li>
+        <li><a href="trakrequsts.html" class="block hover:text-green-600 font-medium">Track Requests</a></li>
+        <li>
+          <a href="login.html" class="bg-green-600 text-white px-3 py-2 rounded-xl hover:bg-green-700 flex items-center gap-1 w-fit">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= REPORT SECTION ================= -->
+  <section class="flex-1 flex items-center justify-center px-4 py-8 sm:py-10">
+    <div class="bg-green-300 text-center p-5 sm:p-6 md:p-8 rounded-2xl shadow-lg w-full max-w-xl">
+
+      <h3 class="text-2xl sm:text-3xl font-bold text-green-900">Report Issue</h3>
+      <p class="text-gray-700 mt-2 text-sm sm:text-base">Fill in the issue details and submit your report.</p>
+
+      <div class="mt-6 space-y-4">
+
+        <!-- Issue Type -->
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-trash text-green-800 text-lg sm:text-xl"></i>
+          <select id="issueType" class="w-full p-3 bg-gray-700 text-white rounded-lg outline-none text-sm sm:text-base">
+            <option value="">Select Issue Type</option>
+            <option value="Garbage Accumulation">Garbage Accumulation</option>
+            <option value="Street Dirt">Street Dirt</option>
+            <option value="Overflowing Bin">Overflowing Bin</option>
+            <option value="Bad Smell">Bad Smell</option>
+          </select>
+        </div>
+
+        <!-- Priority -->
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-flag text-red-500 text-lg sm:text-xl"></i>
+          <select id="priority" class="w-full p-3 bg-gray-700 text-white rounded-lg outline-none text-sm sm:text-base">
+            <option value="">Select Priority</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+          </select>
+        </div>
+
+        <!-- Location -->
+        <div class="flex items-center gap-2">
+          <img src="imgs/map.png" class="w-7 h-7 sm:w-8 sm:h-8" alt="Location">
+          <input type="text" id="location" class="w-full p-3 bg-gray-700 text-white rounded-lg outline-none text-sm sm:text-base" placeholder="Enter location">
+        </div>
+
+        <!-- Description -->
+        <div class="flex items-start gap-2">
+          <img src="imgs/job-description.png" class="w-7 h-7 sm:w-8 sm:h-8 mt-2" alt="Description">
+          <textarea id="desc" rows="4" class="w-full p-3 bg-gray-700 text-white rounded-lg outline-none text-sm sm:text-base resize-none" placeholder="Describe the problem..."></textarea>
+        </div>
+
+        <!-- Image Upload + Camera -->
+        <div class="flex items-center gap-3 justify-center flex-wrap">
+          <label for="imageUpload" class="bg-green-500 text-white px-4 py-2 rounded-lg cursor-pointer hover:bg-green-700 transition text-sm sm:text-base">
+            Upload Image
+          </label>
+          <input type="file" id="imageUpload" hidden accept="image/*">
+
+          <label for="cameraInput" class="bg-blue-500 text-white w-12 h-12 rounded-full cursor-pointer hover:bg-blue-700 flex items-center justify-center transition">
+            <i class="fa-solid fa-camera text-lg sm:text-xl"></i>
+          </label>
+          <input type="file" id="cameraInput" hidden accept="image/*" capture="environment">
+        </div>
+
+        <!-- Preview -->
+        <img id="preview" class="mx-auto rounded-xl w-28 h-28 sm:w-36 sm:h-36 object-cover border border-gray-300 hidden" alt="Preview">
+
+        <!-- Buttons -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+          <button onclick="submitReport()"
+            class="bg-green-600 text-white px-6 py-3 rounded-xl hover:bg-green-700 w-full font-semibold text-base sm:text-lg transition">
+            Submit Report
+          </button>
+
+          <button onclick="clearForm()"
+            class="bg-white text-gray-800 px-6 py-3 rounded-xl hover:bg-gray-100 w-full font-semibold text-base sm:text-lg transition border border-gray-200">
+            Clear
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    // Image preview
+    const imageInput = document.getElementById("imageUpload");
+    const cameraInput = document.getElementById("cameraInput");
+    const preview = document.getElementById("preview");
+    let selectedImageData = null;
+
+    function showPreview(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        selectedImageData = e.target.result;
+        preview.src = selectedImageData;
+        preview.classList.remove("hidden");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    imageInput.addEventListener("change", function () {
+      showPreview(this.files[0]);
+    });
+
+    cameraInput.addEventListener("change", function () {
+      showPreview(this.files[0]);
+    });
+
+    function generateRequestId() {
+      return "#" + Math.floor(Math.random() * 9000 + 1000);
+    }
+
+    function clearForm() {
+      document.getElementById("issueType").value = "";
+      document.getElementById("priority").value = "";
+      document.getElementById("location").value = "";
+      document.getElementById("desc").value = "";
+      imageInput.value = "";
+      cameraInput.value = "";
+      selectedImageData = null;
+      preview.src = "";
+      preview.classList.add("hidden");
+    }
+
+    function submitReport() {
+      const issueType = document.getElementById("issueType").value.trim();
+      const priority = document.getElementById("priority").value.trim();
+      const location = document.getElementById("location").value.trim();
+      const desc = document.getElementById("desc").value.trim();
+
+      if (!issueType || !priority || !location || !desc) {
+        alert("Please fill all fields!");
+        return;
+      }
+
+      const now = new Date();
+      const date = now.toLocaleDateString();
+      const time = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+      const reportData = {
+        requestId: generateRequestId(),
+        issueType,
+        priority,
+        location,
+        description: desc,
+        date,
+        time,
+        lastUpdate: `${date} - ${time}`,
+        latestMessage: "Your report has been submitted successfully.",
+        statusStep: 1,
+        image: selectedImageData || "./imgs/no-image.png"
+      };
+
+      localStorage.setItem("reportData", JSON.stringify(reportData));
+
+      const reports = JSON.parse(localStorage.getItem("reports") || "[]");
+      reports.push(reportData);
+      localStorage.setItem("reports", JSON.stringify(reports));
+
+      alert("✅ Report Sent Successfully!");
+      window.location.href = "trakrequsts.html";
+    }
+  </script>
+
+</body>
+</html>

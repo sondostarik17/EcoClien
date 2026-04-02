@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Requests</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+
+<body class="bg-[#f5f7f6] font-sans text-gray-800">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="bg-white shadow-sm border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4">
+
+        <!-- Logo -->
+        <div class="flex items-center gap-3">
+          <img src="./imgs/photo_2026-03-22_06-43-35.jpg" alt="Logo"
+            class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border border-gray-200" />
+          <div>
+            <h1 class="text-base sm:text-lg font-bold text-green-800">Clean City</h1>
+            <p class="text-xs sm:text-sm text-gray-500">For a Cleaner Environment</p>
+          </div>
+        </div>
+
+        <!-- Desktop Menu -->
+        <ul class="hidden lg:flex items-center gap-3 text-sm font-medium">
+          <li><a href="index.html" class="px-4 py-2 rounded-xl hover:bg-green-100 hover:text-green-700 transition">Home</a></li>
+          <li><a href="Report.html" class="px-4 py-2 rounded-xl hover:bg-green-100 hover:text-green-700 transition">Report Issue</a></li>
+          <li><a href="map.html" class="px-4 py-2 rounded-xl hover:bg-green-100 hover:text-green-700 transition">Map</a></li>
+          <li><a href="contact.html" class="px-4 py-2 rounded-xl hover:bg-green-100 hover:text-green-700 transition">Contact</a></li>
+          <li><a href="Awareness.html" class="px-4 py-2 rounded-xl hover:bg-green-100 hover:text-green-700 transition">Awareness</a></li>
+          <li><a href="trakrequsts.html" class="px-4 py-2 rounded-xl bg-green-100 text-green-700 font-semibold">Track Requests</a></li>
+          <li>
+            <a href="login.html" class="bg-green-600 text-white px-4 py-2 rounded-xl hover:bg-green-700 transition flex items-center gap-2">
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+              Log Out
+            </a>
+          </li>
+        </ul>
+
+        <!-- Mobile Button -->
+        <button id="menuBtn" class="lg:hidden text-gray-700 text-2xl">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="menuList" class="hidden lg:hidden pb-4">
+        <ul class="flex flex-col gap-2 text-sm font-medium">
+          <li><a href="index.html" class="block px-4 py-3 rounded-xl hover:bg-green-100">Home</a></li>
+          <li><a href="Report.html" class="block px-4 py-3 rounded-xl hover:bg-green-100">Report Issue</a></li>
+          <li><a href="map.html" class="block px-4 py-3 rounded-xl hover:bg-green-100">Map</a></li>
+          <li><a href="contact.html" class="block px-4 py-3 rounded-xl hover:bg-green-100">Contact</a></li>
+          <li><a href="Awareness.html" class="block px-4 py-3 rounded-xl hover:bg-green-100">Awareness</a></li>
+          <li><a href="trakrequsts.html" class="block px-4 py-3 rounded-xl bg-green-100 text-green-700 font-semibold">Track Requests</a></li>
+          <li>
+            <a href="login.html" class="block bg-green-600 text-white px-4 py-3 rounded-xl hover:bg-green-700 transition">
+              Log Out
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
+    <div class="bg-gradient-to-r from-[#e9f7ef] to-[#f5fbf7] rounded-3xl p-5 sm:p-6 md:p-8 shadow-sm border border-green-100">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-4 w-full md:w-auto text-center sm:text-left">
+          <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white shadow flex items-center justify-center">
+            <img src="./imgs/photo_2026-03-22_06-43-35.jpg" alt="Track Requests"
+              class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover">
+          </div>
+
+          <div>
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-green-800">Track Requests</h1>
+            <h2 class="text-lg sm:text-xl md:text-2xl font-semibold text-green-700 mt-1">تتبع البلاغات</h2>
+            <p class="text-gray-600 mt-2 text-sm md:text-base">
+              You can track the status of the reports you have submitted.
+            </p>
+            <p class="text-gray-500 text-sm">
+              يمكنك متابعة حالة البلاغات التي قمت بإرسالها.
+            </p>
+          </div>
+        </div>
+
+        <div class="hidden md:block">
+          <img src="./imgs/bin.png" alt="Decoration" class="w-24 lg:w-28 opacity-90">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SEARCH ================= -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
+    <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-4 md:p-5">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">Search by Request ID</label>
+          <div class="relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+            <input id="requestInput" type="text" placeholder="Enter Request ID (e.g. #1025)"
+              class="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm sm:text-base">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">Filter by Status</label>
+          <select id="statusFilter"
+            class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500 text-sm sm:text-base">
+            <option>All Status</option>
+            <option>Submitted</option>
+            <option>Received</option>
+            <option>Under Review</option>
+            <option>In Progress</option>
+            <option>Resolved</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REQUEST CARD ================= -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 mb-10">
+    <div class="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+
+      <div class="p-4 sm:p-5 md:p-6">
+        <div class="flex flex-col xl:flex-row gap-5">
+
+          <!-- Image -->
+          <div class="w-full xl:w-[220px]">
+            <img id="issueImage" src="./imgs/no-image.png" alt="Issue"
+              class="w-full h-[220px] sm:h-[260px] xl:h-[160px] rounded-2xl object-cover border border-gray-200">
+          </div>
+
+          <!-- Right Side -->
+          <div class="flex-1">
+            <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
+              <div>
+                <p class="text-gray-500 text-sm">Request ID</p>
+                <h2 id="requestid" class="text-2xl sm:text-3xl md:text-4xl font-bold text-green-700">---</h2>
+              </div>
+
+              <div id="statusBox"
+                class="inline-flex items-center gap-3 bg-gray-100 text-gray-600 px-4 py-3 rounded-2xl border border-gray-200 w-fit">
+                <div id="statusSpinner"
+                  class="w-4 h-4 border-2 border-gray-500 border-t-transparent rounded-full animate-spin"></div>
+                <div>
+                  <p id="statusText" class="font-bold text-sm sm:text-base">Pending</p>
+                  <p id="statusArabic" class="text-xs sm:text-sm">قيد الانتظار</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Details Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mt-6">
+
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                <div class="flex items-center gap-3 mb-2">
+                  <i class="fa-solid fa-trash text-green-700 text-lg"></i>
+                  <h3 class="font-semibold text-gray-700 text-sm sm:text-base">Issue Type</h3>
+                </div>
+                <p id="issuetype" class="text-gray-800 font-medium text-sm sm:text-base">---</p>
+                <p class="text-xs sm:text-sm text-gray-500">نوع المشكلة</p>
+              </div>
+
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                <div class="flex items-center gap-3 mb-2">
+                  <i class="fa-solid fa-location-dot text-green-700 text-lg"></i>
+                  <h3 class="font-semibold text-gray-700 text-sm sm:text-base">Location</h3>
+                </div>
+                <p id="location" class="text-gray-800 font-medium text-sm sm:text-base break-words">---</p>
+                <p class="text-xs sm:text-sm text-gray-500">الموقع</p>
+              </div>
+
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                <div class="flex items-center gap-3 mb-2">
+                  <i class="fa-solid fa-calendar-days text-green-700 text-lg"></i>
+                  <h3 class="font-semibold text-gray-700 text-sm sm:text-base">Submitted Date</h3>
+                </div>
+                <p id="submissiondate" class="text-gray-800 font-medium text-sm sm:text-base">---</p>
+                <p id="time" class="text-xs sm:text-sm text-gray-500">---</p>
+              </div>
+
+              <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100">
+                <div class="flex items-center gap-3 mb-2">
+                  <i class="fa-solid fa-flag text-red-500 text-lg"></i>
+                  <h3 class="font-semibold text-gray-700 text-sm sm:text-base">Priority</h3>
+                </div>
+                <p id="priority" class="text-red-500 font-bold text-sm sm:text-base">---</p>
+                <p class="text-xs sm:text-sm text-gray-500">الأولوية</p>
+              </div>
+            </div>
+
+            <div class="mt-5 bg-gray-50 border border-gray-100 rounded-2xl p-4">
+              <div class="flex items-center gap-3 mb-2">
+                <i class="fa-solid fa-align-left text-green-700 text-lg"></i>
+                <h3 class="font-semibold text-gray-700 text-sm sm:text-base">Description</h3>
+              </div>
+              <p id="description" class="text-gray-700 leading-7 text-sm sm:text-base break-words">---</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= TIMELINE ================= -->
+      <div class="px-4 sm:px-5 md:px-6 pb-6">
+        <h2 class="text-xl sm:text-2xl font-bold text-green-800 mb-6">Progress Status</h2>
+
+        <!-- Mobile Timeline -->
+        <div class="flex flex-col gap-4 md:hidden">
+          <div class="step flex items-center gap-4" data-step="1">
+            <div class="step-icon w-12 h-12 rounded-full bg-gray-300 text-white flex items-center justify-center"><i class="fa-solid fa-paper-plane"></i></div>
+            <h3 class="font-semibold">Submitted</h3>
+          </div>
+
+          <div class="step flex items-center gap-4" data-step="2">
+            <div class="step-icon w-12 h-12 rounded-full bg-gray-300 text-white flex items-center justify-center"><i class="fa-solid fa-check"></i></div>
+            <h3 class="font-semibold">Received</h3>
+          </div>
+
+          <div class="step flex items-center gap-4" data-step="3">
+            <div class="step-icon w-12 h-12 rounded-full bg-gray-300 text-white flex items-center justify-center"><i class="fa-solid fa-clipboard-list"></i></div>
+            <h3 class="font-semibold">Under Review</h3>
+          </div>
+
+          <div class="step flex items-center gap-4" data-step="4">
+            <div class="step-icon w-12 h-12 rounded-full bg-gray-300 text-white flex items-center justify-center"><i class="fa-solid fa-person-digging"></i></div>
+            <h3 class="font-semibold">In Progress</h3>
+          </div>
+
+          <div class="step flex items-center gap-4" data-step="5">
+            <div class="step-icon w-12 h-12 rounded-full bg-gray-300 text-white flex items-center justify-center"><i class="fa-solid fa-check-double"></i></div>
+            <h3 class="font-semibold">Resolved</h3>
+          </div>
+        </div>
+
+        <!-- Desktop Timeline -->
+        <div class="relative hidden md:block">
+          <div class="absolute top-7 left-0 w-full h-1 bg-gray-200 rounded-full"></div>
+          <div id="progressLine" class="absolute top-7 left-0 h-1 bg-green-500 rounded-full transition-all duration-500" style="width: 0%;"></div>
+
+          <div class="grid grid-cols-5 gap-6 relative">
+            <div class="step flex flex-col items-center gap-3 text-center" data-step="1">
+              <div class="step-icon w-14 h-14 rounded-full bg-gray-300 text-white flex items-center justify-center shadow-lg z-10"><i class="fa-solid fa-paper-plane"></i></div>
+              <h3 class="font-semibold">Submitted</h3>
+            </div>
+
+            <div class="step flex flex-col items-center gap-3 text-center" data-step="2">
+              <div class="step-icon w-14 h-14 rounded-full bg-gray-300 text-white flex items-center justify-center shadow-lg z-10"><i class="fa-solid fa-check"></i></div>
+              <h3 class="font-semibold">Received</h3>
+            </div>
+
+            <div class="step flex flex-col items-center gap-3 text-center" data-step="3">
+              <div class="step-icon w-14 h-14 rounded-full bg-gray-300 text-white flex items-center justify-center shadow-lg z-10"><i class="fa-solid fa-clipboard-list"></i></div>
+              <h3 class="font-semibold">Under Review</h3>
+            </div>
+
+            <div class="step flex flex-col items-center gap-3 text-center" data-step="4">
+              <div class="step-icon w-14 h-14 rounded-full bg-gray-300 text-white flex items-center justify-center shadow-lg z-10"><i class="fa-solid fa-person-digging"></i></div>
+              <h3 class="font-semibold">In Progress</h3>
+            </div>
+
+            <div class="step flex flex-col items-center gap-3 text-center" data-step="5">
+              <div class="step-icon w-14 h-14 rounded-full bg-gray-300 text-white flex items-center justify-center shadow-lg z-10"><i class="fa-solid fa-check-double"></i></div>
+              <h3 class="font-semibold">Resolved</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= LAST UPDATE ================= -->
+      <div class="px-4 sm:px-5 md:px-6 pb-6">
+        <div class="bg-blue-50 border border-blue-100 rounded-2xl p-4 md:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="flex items-start gap-3">
+            <div class="w-11 h-11 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-circle-info"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-blue-800 text-sm sm:text-base">Latest Update</h3>
+              <p id="latestMessage" class="text-gray-700 mt-1 text-sm sm:text-base">
+                No updates yet.
+              </p>
+            </div>
+          </div>
+
+          <div class="text-xs sm:text-sm text-gray-500 lg:text-right">
+            <p>Updated on:</p>
+            <p id="lastupdate" class="font-semibold text-gray-700">---</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ACTION BUTTONS ================= -->
+      <div class="px-4 sm:px-5 md:px-6 pb-6">
+        <div class="flex flex-col sm:flex-row gap-4 justify-between">
+
+          <button class="border-2 border-gray-300 text-gray-700 px-6 py-4 rounded-2xl text-sm sm:text-base font-semibold hover:border-green-600 hover:text-green-600 transition-all duration-300 flex items-center justify-center gap-2">
+            <i class="fa-solid fa-bell"></i>
+            Get Notifications
+          </button>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button onclick="simulateNextStatus()"
+              class="bg-amber-500 text-white px-6 py-4 rounded-2xl text-sm sm:text-base font-semibold hover:bg-amber-600 transition-all duration-300 shadow-md hover:shadow-xl">
+              Next Status (Demo)
+            </button>
+
+            <button class="bg-green-600 text-white px-8 py-4 rounded-2xl text-sm sm:text-base font-semibold hover:bg-green-700 transition-all duration-300 shadow-md hover:shadow-xl focus:ring-4 focus:ring-green-200">
+              View Details
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById("menuBtn");
+    const menuList = document.getElementById("menuList");
+    menuBtn.addEventListener("click", () => {
+      menuList.classList.toggle("hidden");
+    });
+
+    let reportData = JSON.parse(localStorage.getItem("reportData"));
+
+    if (reportData) {
+      fillReportData(reportData);
+      updateStatus(reportData.statusStep || 1);
+    } else {
+      updateStatus(0);
+    }
+
+    function fillReportData(data) {
+      document.getElementById("requestid").textContent = data.requestId || "---";
+      document.getElementById("issuetype").textContent = data.issueType || "---";
+      document.getElementById("location").textContent = data.location || "---";
+      document.getElementById("submissiondate").textContent = data.date || "---";
+      document.getElementById("time").textContent = data.time || "---";
+      document.getElementById("priority").textContent = data.priority || "---";
+      document.getElementById("lastupdate").textContent = data.lastUpdate || "---";
+      document.getElementById("latestMessage").textContent = data.latestMessage || "No updates yet.";
+      document.getElementById("description").textContent = data.description || "---";
+
+      if (data.image) {
+        document.getElementById("issueImage").src = data.image;
+      }
+    }
+
+    function updateStatus(currentStep) {
+      const steps = document.querySelectorAll(".step");
+      const progressLine = document.getElementById("progressLine");
+      const statusText = document.getElementById("statusText");
+      const statusArabic = document.getElementById("statusArabic");
+      const statusBox = document.getElementById("statusBox");
+      const spinner = document.getElementById("statusSpinner");
+
+      const statusNames = {
+        0: ["Pending", "قيد الانتظار"],
+        1: ["Submitted", "تم الإرسال"],
+        2: ["Received", "تم الاستلام"],
+        3: ["Under Review", "قيد المراجعة"],
+        4: ["In Progress", "جاري التنفيذ"],
+        5: ["Resolved", "تم الحل"]
+      };
+
+      steps.forEach((step) => {
+        const icon = step.querySelector(".step-icon");
+        const stepNumber = Number(step.dataset.step);
+
+        icon.className = icon.className.replace(/bg-\S+/g, "").trim();
+
+        if (currentStep === 0) {
+          icon.classList.add("bg-gray-300");
+        } else if (stepNumber < currentStep) {
+          icon.classList.add("bg-green-600");
+        } else if (stepNumber === currentStep) {
+          icon.classList.add("bg-amber-500");
+        } else {
+          icon.classList.add("bg-gray-300");
+        }
+      });
+
+      const widths = {
+        0: "0%",
+        1: "0%",
+        2: "25%",
+        3: "50%",
+        4: "75%",
+        5: "100%"
+      };
+
+      if (progressLine) {
+        progressLine.style.width = widths[currentStep] || "0%";
+      }
+
+      statusText.textContent = statusNames[currentStep][0];
+      statusArabic.textContent = statusNames[currentStep][1];
+
+      if (currentStep === 0) {
+        statusBox.className = "inline-flex items-center gap-3 bg-gray-100 text-gray-600 px-4 py-3 rounded-2xl border border-gray-200 w-fit";
+        spinner.className = "w-4 h-4 border-2 border-gray-500 border-t-transparent rounded-full animate-spin";
+      } else if (currentStep < 5) {
+        statusBox.className = "inline-flex items-center gap-3 bg-amber-50 text-amber-700 px-4 py-3 rounded-2xl border border-amber-200 w-fit";
+        spinner.className = "w-4 h-4 border-2 border-amber-500 border-t-transparent rounded-full animate-spin";
+      } else {
+        statusBox.className = "inline-flex items-center gap-3 bg-green-50 text-green-700 px-4 py-3 rounded-2xl border border-green-200 w-fit";
+        spinner.className = "w-4 h-4 bg-green-600 rounded-full";
+      }
+    }
+
+    const requestInput = document.getElementById("requestInput");
+    requestInput.addEventListener("input", () => {
+      const current = JSON.parse(localStorage.getItem("reportData"));
+      if (!current) return;
+
+      const typed = requestInput.value.trim().toLowerCase();
+      const id = (current.requestId || "").toLowerCase();
+
+      if (typed === "" || typed === id) {
+        fillReportData(current);
+        updateStatus(current.statusStep || 1);
+      } else {
+        document.getElementById("requestid").textContent = "Not Found";
+        document.getElementById("issuetype").textContent = "---";
+        document.getElementById("location").textContent = "---";
+        document.getElementById("submissiondate").textContent = "---";
+        document.getElementById("time").textContent = "---";
+        document.getElementById("priority").textContent = "---";
+        document.getElementById("description").textContent = "---";
+        document.getElementById("latestMessage").textContent = "No matching request found.";
+        document.getElementById("lastupdate").textContent = "---";
+        document.getElementById("issueImage").src = "./imgs/no-image.png";
+        updateStatus(0);
+      }
+    });
+
+    function simulateNextStatus() {
+      let current = JSON.parse(localStorage.getItem("reportData"));
+      if (!current) {
+        alert("No report found yet. Submit a report first.");
+        return;
+      }
+
+      if (current.statusStep < 5) {
+        current.statusStep += 1;
+      }
+
+      const now = new Date();
+      const date = now.toLocaleDateString();
+      const time = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+      const messages = {
+        1: "Your report has been submitted successfully.",
+        2: "Your report has been received by the team.",
+        3: "Your report is under review.",
+        4: "The cleaning team has been assigned and is on the way to the location.",
+        5: "The issue has been resolved successfully."
+      };
+
+      current.lastUpdate = `${date} - ${time}`;
+      current.latestMessage = messages[current.statusStep];
+
+      localStorage.setItem("reportData", JSON.stringify(current));
+      reportData = current;
+
+      fillReportData(current);
+      updateStatus(current.statusStep);
+    }
+  </script>
+
+</body>
+</html>
